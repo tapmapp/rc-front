@@ -8,7 +8,6 @@ export const initSocket = (): void => {
     console.log('Initialing socket ...', process.env.NEXT_PUBLIC_SOCKET_URL);
 
     socket = io(process.env.NEXT_PUBLIC_SOCKET_URL as string, {
-        path: "/clients/socketio/hubs/Centro",
         autoConnect: true,
         reconnection: true,
     });
